@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Generator Teorii Spiskowych</title>
+    <link rel="stylesheet" href="generator.css">
+</head>
+<body>
+
+    <h1>Generator Teorii Spiskowych</h1>
+
+    <p id="gotowateoria">Kliknij przycisk, aby odkryć prawdę...</p>
+    <button type="button" onclick="zrob_teorie()" id="teoria">
+        <img src="przyciskk.png" alt="Nowa Teoria">
+    </button>
+    <div id="panel-trybow">
+        <button onclick="wybierzTryb('absurd', this)">absurd do potęgi</button>
+        <button onclick="wybierzTryb('realistyczny', this)">realistyczny bełkot</button>
+        <button onclick="wybierzTryb('creepy', this)">creepy jak ten jeden nauczyciel</button>
+        <button onclick="wybierzTryb('narracyjne', this)">ploty</button>
+    </div>
+
+    <div id="autor">
+        © 2026 Moryson Klaudia 4ti
+    </div>
+
+    <script src="geerator.js"></script>
+</body>
+</html>
